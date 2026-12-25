@@ -16,3 +16,7 @@ node guess.js
 - 随机数（Math.random）
 - 读取命令行输入（readline）
 - 回调函数与异步
+
+## 关于作者
+
+我是 hollysheet1225，这是我在学习全栈开发路上的第一个小项目。
